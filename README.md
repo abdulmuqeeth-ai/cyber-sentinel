@@ -204,23 +204,5 @@ If you find this project helpful:
 
 ---
 
-## 📋 **HOW TO ADD README.md TO GITHUB:**
-
-### Method 1: Direct on GitHub (Easiest)
-1. Go to your repository: `https://github.com/abdulmuqeeth-ai/cyber-sentinel`
-2. Click **"Add file"** (green button)
-3. Select **"Create new file"**
-4. Name it: `README.md`
-5. **Copy** the entire code above
-6. **Paste** into the file
-7. Scroll down, click **"Commit new file"**
-
-### Method 2: Upload
-1. Click **"Add file"** → **"Upload files"**
-2. Create a file named `README.md` on Desktop
-3. Paste the code into it
-4. Drag and drop to GitHub
-5. Commit changes
-
 🔗 Live Website: https://abdulmuqeeth-ai.github.io/cyber-sentinel/
 
